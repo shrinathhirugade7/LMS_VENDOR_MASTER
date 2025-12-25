@@ -30,7 +30,6 @@ namespace Helper.Data
 
         public DbSet<T_INVOICE_HDR> T_INVOICE_HDRs { get; set; }
         public DbSet<MVendor> MVendors { get; set; }
-        public DbSet<TExportFileChecksum> ExportFileChecksum { get; set; }
 
     }
 }

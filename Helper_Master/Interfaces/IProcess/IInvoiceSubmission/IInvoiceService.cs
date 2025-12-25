@@ -11,5 +11,7 @@ namespace Helper_Master.Interfaces.IProcess.IInvoiceSubmission
     {
        // Task<List<InvoiceBulkUploadData>> GetBulkInvoices();
         Task<List<InvoiceBulkUploadData>> GetInvoiceBulkDataAsync();
+        Task SaveAndValidateTempAsync(List<InvoiceBulkTempDto> list, string sessionId);
+        Task<List<InvoiceBulkTempView>> GetInvoiceTempAsync(string sessionId);
     }
 }

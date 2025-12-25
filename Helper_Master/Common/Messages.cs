@@ -93,10 +93,5 @@
         public const string MandatoryFields = "Star Fields are mandatory";
         public const string RecordNotFound = "Requested record not found";
         public const string StatusActive = "Active";
-
-
-        //Checksum
-        public const string ChecksumAdded = "Checksum Added Successfully";
-
     }
 }
