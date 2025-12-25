@@ -64,38 +64,6 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Masters.ChecksumController",
-    "Method": "AddChecksum",
-    "RelativePath": "api/Checksum/AddChecksum",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "checksum",
-        "Type": "Helper_Master.Models.Process.InvoiceSubmission.TExportFileChecksumDto",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Masters.ChecksumController",
-    "Method": "GetChecksumByMonth",
-    "RelativePath": "api/Checksum/GetChecksumByMonth/{month}",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "month",
-        "Type": "System.String",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
     "ContainingType": "LMS_VENDOR_MASTER.Controllers.Portal.CryptoController",
     "Method": "Test",
     "RelativePath": "api/Crypto/encrypt-decrypt",
@@ -151,6 +119,43 @@
     "IsController": true,
     "Order": 0,
     "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Process.InvoiceSubmission.InvoiceController",
+    "Method": "GetInvoiceTemp",
+    "RelativePath": "api/Invoice/GetInvoiceTemp",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sessionId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Process.InvoiceSubmission.InvoiceController",
+    "Method": "UploadInvoiceTemp",
+    "RelativePath": "api/Invoice/UploadInvoiceTemp",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "list",
+        "Type": "System.Collections.Generic.List\u00601[[Helper_Master.Models.Process.InvoiceSubmission.InvoiceBulkTempDto, Helper_Master, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": true
+      },
+      {
+        "Name": "sessionId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
     "ReturnTypes": []
   },
   {

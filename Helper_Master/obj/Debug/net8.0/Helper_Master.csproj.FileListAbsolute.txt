@@ -103,3 +103,18 @@ F:\Flologic\LMS_VENDOR_PORTAL\LMSVendorNew\LMS_VENDOR_MASTER\Helper_Master\obj\D
 F:\Flologic\LMS_VENDOR_PORTAL\LMSVendorNew\LMS_VENDOR_MASTER\Helper_Master\obj\Debug\net8.0\refint\Helper_Master.dll
 F:\Flologic\LMS_VENDOR_PORTAL\LMSVendorNew\LMS_VENDOR_MASTER\Helper_Master\obj\Debug\net8.0\Helper_Master.pdb
 F:\Flologic\LMS_VENDOR_PORTAL\LMSVendorNew\LMS_VENDOR_MASTER\Helper_Master\obj\Debug\net8.0\ref\Helper_Master.dll
+D:\Flologic Project\LMS VENDOR PORTAL\LMS_VENDOR_MASTER\Helper_Master\bin\Debug\net8.0\Helper_Master.deps.json
+D:\Flologic Project\LMS VENDOR PORTAL\LMS_VENDOR_MASTER\Helper_Master\bin\Debug\net8.0\Helper_Master.dll
+D:\Flologic Project\LMS VENDOR PORTAL\LMS_VENDOR_MASTER\Helper_Master\bin\Debug\net8.0\Helper_Master.pdb
+D:\Flologic Project\LMS VENDOR PORTAL\LMS_VENDOR_MASTER\Helper_Master\bin\Debug\net8.0\Cryptography.dll
+D:\Flologic Project\LMS VENDOR PORTAL\LMS_VENDOR_MASTER\Helper_Master\bin\Debug\net8.0\FSL.dll
+D:\Flologic Project\LMS VENDOR PORTAL\LMS_VENDOR_MASTER\Helper_Master\obj\Debug\net8.0\Helper_Master.csproj.AssemblyReference.cache
+D:\Flologic Project\LMS VENDOR PORTAL\LMS_VENDOR_MASTER\Helper_Master\obj\Debug\net8.0\Helper_Master.GeneratedMSBuildEditorConfig.editorconfig
+D:\Flologic Project\LMS VENDOR PORTAL\LMS_VENDOR_MASTER\Helper_Master\obj\Debug\net8.0\Helper_Master.AssemblyInfoInputs.cache
+D:\Flologic Project\LMS VENDOR PORTAL\LMS_VENDOR_MASTER\Helper_Master\obj\Debug\net8.0\Helper_Master.AssemblyInfo.cs
+D:\Flologic Project\LMS VENDOR PORTAL\LMS_VENDOR_MASTER\Helper_Master\obj\Debug\net8.0\Helper_Master.csproj.CoreCompileInputs.cache
+D:\Flologic Project\LMS VENDOR PORTAL\LMS_VENDOR_MASTER\Helper_Master\obj\Debug\net8.0\Helper_M.9B60B5C1.Up2Date
+D:\Flologic Project\LMS VENDOR PORTAL\LMS_VENDOR_MASTER\Helper_Master\obj\Debug\net8.0\Helper_Master.dll
+D:\Flologic Project\LMS VENDOR PORTAL\LMS_VENDOR_MASTER\Helper_Master\obj\Debug\net8.0\refint\Helper_Master.dll
+D:\Flologic Project\LMS VENDOR PORTAL\LMS_VENDOR_MASTER\Helper_Master\obj\Debug\net8.0\Helper_Master.pdb
+D:\Flologic Project\LMS VENDOR PORTAL\LMS_VENDOR_MASTER\Helper_Master\obj\Debug\net8.0\ref\Helper_Master.dll

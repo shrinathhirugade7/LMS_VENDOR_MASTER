@@ -620,32 +620,5 @@ namespace Helper.Data
             public string? Status { get; set; }
         }
 
-        [Table("T_EXPORTFILE_CHECKSUM")]
-        public class TExportFileChecksum
-        {
-            [Key]
-            [Column("PKID")]
-            public int PkId { get; set; }
-
-            [Column("VENDOREMAIL")]
-            public string VendorEmail { get; set; }
-            [Column("INVOICE_MONTH")]
-            public string InvoiceMonth { get; set; }
-
-            [Column("FILENAME")]
-            public string FileName { get; set; }
-
-            [Column("CHECKSOME")]
-            public string CheckSome { get; set; }
-
-            [Column("CREATED_BY")]
-            public string? CreatedBy { get; set; }
-
-            [Column("CREATION_DATE")]
-            public DateTime? CreationDate { get; set; }
-
-            [Column("IS_ACTIVE")]
-            public bool? IsActive { get; set; }
-        }
     }
 }

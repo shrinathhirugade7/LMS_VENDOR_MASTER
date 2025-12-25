@@ -1,23 +1,24 @@
 {
   "format": 1,
   "restore": {
-    "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Helper_Master.csproj": {}
+    "D:\\Flologic Project\\LMS VENDOR PORTAL\\LMS_VENDOR_MASTER\\Helper_Master\\Helper_Master.csproj": {}
   },
   "projects": {
-    "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Helper_Master.csproj": {
+    "D:\\Flologic Project\\LMS VENDOR PORTAL\\LMS_VENDOR_MASTER\\Helper_Master\\Helper_Master.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Helper_Master.csproj",
+        "projectUniqueName": "D:\\Flologic Project\\LMS VENDOR PORTAL\\LMS_VENDOR_MASTER\\Helper_Master\\Helper_Master.csproj",
         "projectName": "Helper_Master",
-        "projectPath": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Helper_Master.csproj",
-        "packagesPath": "C:\\Users\\4985\\.nuget\\packages\\",
-        "outputPath": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\obj\\",
+        "projectPath": "D:\\Flologic Project\\LMS VENDOR PORTAL\\LMS_VENDOR_MASTER\\Helper_Master\\Helper_Master.csproj",
+        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+        "outputPath": "D:\\Flologic Project\\LMS VENDOR PORTAL\\LMS_VENDOR_MASTER\\Helper_Master\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
         ],
         "configFilePaths": [
-          "C:\\Users\\4985\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,7 +27,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -51,6 +51,10 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.1.66, )"
+            },
             "Microsoft.EntityFrameworkCore": {
               "target": "Package",
               "version": "[9.0.8, )"

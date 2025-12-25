@@ -47,6 +47,19 @@
           }
         }
       },
+      "Dapper/2.1.66": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/Dapper.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/Dapper.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Microsoft.AspNetCore.Authentication.JwtBearer/3.1.32": {
         "type": "package",
         "dependencies": {
@@ -2623,6 +2636,7 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
+          "Dapper": "2.1.66",
           "Microsoft.EntityFrameworkCore": "9.0.8",
           "Microsoft.EntityFrameworkCore.SqlServer": "9.0.8",
           "Microsoft.Extensions.Configuration.Abstractions": "9.0.8",
@@ -2675,6 +2689,25 @@
         "azureicon.png",
         "lib/netstandard2.0/Azure.Identity.dll",
         "lib/netstandard2.0/Azure.Identity.xml"
+      ]
+    },
+    "Dapper/2.1.66": {
+      "sha512": "/q77jUgDOS+bzkmk3Vy9SiWMaetTw+NOoPAV0xPBsGVAyljd5S6P+4RUW7R3ZUGGr9lDRyPKgAMj2UAOwvqZYw==",
+      "type": "package",
+      "path": "dapper/2.1.66",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Dapper.png",
+        "dapper.2.1.66.nupkg.sha512",
+        "dapper.nuspec",
+        "lib/net461/Dapper.dll",
+        "lib/net461/Dapper.xml",
+        "lib/net8.0/Dapper.dll",
+        "lib/net8.0/Dapper.xml",
+        "lib/netstandard2.0/Dapper.dll",
+        "lib/netstandard2.0/Dapper.xml",
+        "readme.md"
       ]
     },
     "Microsoft.AspNetCore.Authentication.JwtBearer/3.1.32": {
@@ -8165,6 +8198,7 @@
   },
   "projectFileDependencyGroups": {
     "net8.0": [
+      "Dapper >= 2.1.66",
       "Helper_Master >= 1.0.0",
       "Microsoft.AspNetCore.Authentication.JwtBearer >= 3.1.32",
       "Microsoft.EntityFrameworkCore.SqlServer >= 9.0.8",
@@ -8175,23 +8209,25 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\4985\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\Admin\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {},
+    "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER.csproj",
+      "projectUniqueName": "D:\\Flologic Project\\LMS VENDOR PORTAL\\LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER.csproj",
       "projectName": "LMS_VENDOR_MASTER",
-      "projectPath": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER.csproj",
-      "packagesPath": "C:\\Users\\4985\\.nuget\\packages\\",
-      "outputPath": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER\\obj\\",
+      "projectPath": "D:\\Flologic Project\\LMS VENDOR PORTAL\\LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER.csproj",
+      "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+      "outputPath": "D:\\Flologic Project\\LMS VENDOR PORTAL\\LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+        "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
       ],
       "configFilePaths": [
-        "C:\\Users\\4985\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -8200,15 +8236,14 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Helper_Master.csproj": {
-              "projectPath": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Helper_Master.csproj"
+            "D:\\Flologic Project\\LMS VENDOR PORTAL\\LMS_VENDOR_MASTER\\Helper_Master\\Helper_Master.csproj": {
+              "projectPath": "D:\\Flologic Project\\LMS VENDOR PORTAL\\LMS_VENDOR_MASTER\\Helper_Master\\Helper_Master.csproj"
             }
           }
         }
@@ -8229,6 +8264,10 @@
       "net8.0": {
         "targetAlias": "net8.0",
         "dependencies": {
+          "Dapper": {
+            "target": "Package",
+            "version": "[2.1.66, )"
+          },
           "Microsoft.AspNetCore.Authentication.JwtBearer": {
             "target": "Package",
             "version": "[3.1.32, )"

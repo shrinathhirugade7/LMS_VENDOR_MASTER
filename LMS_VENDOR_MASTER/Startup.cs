@@ -34,7 +34,6 @@ namespace TravelBookingMaster
             services.AddScoped<IEmployee, EmployeeMaster>();
             services.AddScoped<IVendor, VendorMaster>();
             services.AddScoped<IInvoiceService, InvoiceService>();
-            services.AddScoped<IExportFileChecksum, ExportFileChecksum>();
 
             services.AddCors(options =>
             {

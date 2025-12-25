@@ -1,5 +1,6 @@
 ﻿using Helper_Master.Interfaces;
 using Helper_Master.Interfaces.IProcess.IInvoiceSubmission;
+using Helper_Master.Models.Process.InvoiceSubmission;
 using Microsoft.AspNetCore.Mvc;
 
 namespace LMS_VENDOR_MASTER.Controllers.Process.InvoiceSubmission
@@ -55,5 +56,46 @@ namespace LMS_VENDOR_MASTER.Controllers.Process.InvoiceSubmission
                 //});
             }
         }
+
+        //[HttpPost("UploadInvoiceTemp")]
+        //public async Task<IActionResult> UploadInvoiceTemp(
+        //[FromBody] List<InvoiceBulkTempDto> data,
+        //[FromQuery] string sessionId)
+        //{
+        //    try
+        //    {
+        //        await _invoiceService.SaveAndValidateTempAsync(data, sessionId);
+        //        return Ok(new { success = true });
+        //    }
+        //    catch (Exception ex)
+        //    {
+        //        return StatusCode(500, new
+        //        {
+        //            success = false,
+        //            message = ex.Message
+        //        });
+        //    }
+        //}
+
+        [HttpPost("UploadInvoiceTemp")]
+        public async Task<IActionResult> UploadInvoiceTemp([FromBody] List<InvoiceBulkTempDto> list,string sessionId)
+        {
+            if (list == null || list.Count == 0)
+                return BadRequest("No data received");
+
+            await _invoiceService.SaveAndValidateTempAsync(list, sessionId);
+
+            return Ok(new { success = true });
+        }
+
+
+        // 🔹 Fetch temp data for UI
+        [HttpGet("GetInvoiceTemp")]
+        public async Task<IActionResult> GetInvoiceTemp(string sessionId)
+        {
+            var data = await _invoiceService.GetInvoiceTempAsync(sessionId);
+            return Ok(data);
+        }
+
     }
 }
