@@ -1,0 +1,187 @@
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\appsettings.Development.json
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\appsettings.json
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\AGOSMaster.exe
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\AGOSMaster.deps.json
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\AGOSMaster.runtimeconfig.json
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\AGOSMaster.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\AGOSMaster.pdb
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Azure.Core.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Azure.Identity.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.PlatformAbstractions.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Graph.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Graph.Core.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Nancy.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.ClientModel.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Text.Json.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Helper_Master.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Cryptography.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Helper_Master.pdb
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.csproj.AssemblyReference.cache
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.GeneratedMSBuildEditorConfig.editorconfig
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.AssemblyInfoInputs.cache
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.AssemblyInfo.cs
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.csproj.CoreCompileInputs.cache
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.MvcApplicationPartsAssemblyInfo.cache
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\staticwebassets.build.json
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\staticwebassets.development.json
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\staticwebassets\msbuild.AGOSMaster.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\staticwebassets\msbuild.build.AGOSMaster.props
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.AGOSMaster.props
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.AGOSMaster.props
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\staticwebassets.pack.json
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\scopedcss\bundle\AGOSMaster.styles.css
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.csproj.Up2Date
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\refint\AGOSMaster.dll
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.pdb
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.genruntimeconfig.cache
+D:\Flologic\Application\AGOS\AGOSMaster\AGOSMaster\obj\Debug\net8.0\ref\AGOSMaster.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\appsettings.Development.json
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\appsettings.json
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\AGOSMaster.staticwebassets.endpoints.json
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\AGOSMaster.exe
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\AGOSMaster.deps.json
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\AGOSMaster.runtimeconfig.json
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\AGOSMaster.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\AGOSMaster.pdb
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Azure.Core.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Azure.Identity.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.PlatformAbstractions.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Graph.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Graph.Core.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Nancy.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.ClientModel.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Text.Json.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Helper_Master.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Cryptography.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\bin\Debug\net8.0\Helper_Master.pdb
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.csproj.AssemblyReference.cache
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.AssemblyInfoInputs.cache
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.AssemblyInfo.cs
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.csproj.CoreCompileInputs.cache
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.MvcApplicationPartsAssemblyInfo.cache
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\scopedcss\bundle\AGOSMaster.styles.css
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\staticwebassets.build.json
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\staticwebassets.development.json
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.csproj.Up2Date
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\refint\AGOSMaster.dll
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.pdb
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\AGOSMaster.genruntimeconfig.cache
+D:\Project\AGOS Project\AGOSMaster\AGOSMaster\obj\Debug\net8.0\ref\AGOSMaster.dll

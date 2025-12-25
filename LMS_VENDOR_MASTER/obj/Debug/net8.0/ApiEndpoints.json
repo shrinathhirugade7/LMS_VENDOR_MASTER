@@ -1,0 +1,283 @@
+[
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.AuthenticateController",
+    "Method": "Login",
+    "RelativePath": "api/Authenticate/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "obj",
+        "Type": "Helper_Master.Masters.AuthenticateData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.AuthenticateController",
+    "Method": "UserLogout",
+    "RelativePath": "api/Authenticate/Logout",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "obj",
+        "Type": "Helper_Master.Masters.AuthenticateData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.AuthenticateController",
+    "Method": "OTPVerification",
+    "RelativePath": "api/Authenticate/OTPVerification",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "obj",
+        "Type": "Helper_Master.Masters.OTPData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.AuthenticateController",
+    "Method": "ResendOTP",
+    "RelativePath": "api/Authenticate/ResendOTP",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "obj",
+        "Type": "Helper_Master.Masters.OTPData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Masters.ChecksumController",
+    "Method": "AddChecksum",
+    "RelativePath": "api/Checksum/AddChecksum",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "checksum",
+        "Type": "Helper_Master.Models.Process.InvoiceSubmission.TExportFileChecksumDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Masters.ChecksumController",
+    "Method": "GetChecksumByMonth",
+    "RelativePath": "api/Checksum/GetChecksumByMonth/{month}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "month",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Portal.CryptoController",
+    "Method": "Test",
+    "RelativePath": "api/Crypto/encrypt-decrypt",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CryptoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Masters.EmployeeController",
+    "Method": "getEmpInfo",
+    "RelativePath": "api/Employee/getEmpInfo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employee",
+        "Type": "Helper_Master.Models.EmployeeData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Masters.EmployeeController",
+    "Method": "GetEmployeeByADID",
+    "RelativePath": "api/Employee/GetEmployeeByADID",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employee",
+        "Type": "Helper.Data.Entities\u002BEmployee",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Process.InvoiceSubmission.InvoiceController",
+    "Method": "GetInvoices",
+    "RelativePath": "api/Invoice/GetInvoices",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Masters.VendorController",
+    "Method": "GetVendorById",
+    "RelativePath": "api/Vendor/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Masters.VendorController",
+    "Method": "AddVendor",
+    "RelativePath": "api/Vendor/AddVendor",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "vendor",
+        "Type": "Helper.Data.Entities\u002BMVendor",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Masters.VendorController",
+    "Method": "DeleteVendor",
+    "RelativePath": "api/Vendor/DeleteVendor/{PkVendorId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PkVendorId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Masters.VendorController",
+    "Method": "GetAllVendors",
+    "RelativePath": "api/Vendor/GetAllVendors",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Masters.VendorController",
+    "Method": "UpdateVendor",
+    "RelativePath": "api/Vendor/UpdateVendor",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "vendor",
+        "Type": "Helper.Data.Entities\u002BMVendor",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Portal.WorkItemController",
+    "Method": "GetPersonalqitem",
+    "RelativePath": "api/WorkItem/GetPersonalqitem",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Helper_Master.Models.WorkItemRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LMS_VENDOR_MASTER.Controllers.Portal.WorkItemController",
+    "Method": "GetUserMenus",
+    "RelativePath": "api/WorkItem/GetUserMenus",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employee",
+        "Type": "Helper.Data.Entities\u002BEmployee",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TravelBookingMaster.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[TravelBookingMaster.WeatherForecast, LMS_VENDOR_MASTER, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

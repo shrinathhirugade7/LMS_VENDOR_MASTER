@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{345CACF2-4280-4643-AA6D-7B5134B9409D}|LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER.csproj|f:\\flologic\\lms_vendor_portal\\lmsvendornew\\lms_vendor_master\\lms_vendor_master\\controllers\\masters\\checksumcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{345CACF2-4280-4643-AA6D-7B5134B9409D}|LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER.csproj|solutionrelative:lms_vendor_master\\controllers\\masters\\checksumcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345CACF2-4280-4643-AA6D-7B5134B9409D}|LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER.csproj|f:\\flologic\\lms_vendor_portal\\lmsvendornew\\lms_vendor_master\\lms_vendor_master\\controllers\\masters\\vendorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{345CACF2-4280-4643-AA6D-7B5134B9409D}|LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER.csproj|solutionrelative:lms_vendor_master\\controllers\\masters\\vendorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|f:\\flologic\\lms_vendor_portal\\lmsvendornew\\lms_vendor_master\\helper_master\\interfaces\\imasters\\iexportfilechecksum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|solutionrelative:helper_master\\interfaces\\imasters\\iexportfilechecksum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|f:\\flologic\\lms_vendor_portal\\lmsvendornew\\lms_vendor_master\\helper_master\\masters\\iexportfilechecksum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|solutionrelative:helper_master\\masters\\iexportfilechecksum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|f:\\flologic\\lms_vendor_portal\\lmsvendornew\\lms_vendor_master\\helper_master\\models\\process\\invoicesubmission\\texportfilechecksumdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|solutionrelative:helper_master\\models\\process\\invoicesubmission\\texportfilechecksumdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|f:\\flologic\\lms_vendor_portal\\lmsvendornew\\lms_vendor_master\\helper_master\\common\\checksumhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|solutionrelative:helper_master\\common\\checksumhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|f:\\flologic\\lms_vendor_portal\\lmsvendornew\\lms_vendor_master\\helper_master\\data\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|solutionrelative:helper_master\\data\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|f:\\flologic\\lms_vendor_portal\\lmsvendornew\\lms_vendor_master\\helper_master\\models\\process\\invoicesubmission\\invoicebulkuploaddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|solutionrelative:helper_master\\models\\process\\invoicesubmission\\invoicebulkuploaddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|f:\\flologic\\lms_vendor_portal\\lmsvendornew\\lms_vendor_master\\helper_master\\process\\invoicesubmission\\invoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|solutionrelative:helper_master\\process\\invoicesubmission\\invoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 138,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChecksumHelper.cs",
+              "DocumentMoniker": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Common\\ChecksumHelper.cs",
+              "RelativeDocumentMoniker": "Helper_Master\\Common\\ChecksumHelper.cs",
+              "ToolTip": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Common\\ChecksumHelper.cs",
+              "RelativeToolTip": "Helper_Master\\Common\\ChecksumHelper.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwC0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T14:23:08.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TExportFileChecksumDto.cs",
+              "DocumentMoniker": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Models\\Process\\InvoiceSubmission\\TExportFileChecksumDto.cs",
+              "RelativeDocumentMoniker": "Helper_Master\\Models\\Process\\InvoiceSubmission\\TExportFileChecksumDto.cs",
+              "ToolTip": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Models\\Process\\InvoiceSubmission\\TExportFileChecksumDto.cs",
+              "RelativeToolTip": "Helper_Master\\Models\\Process\\InvoiceSubmission\\TExportFileChecksumDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T14:14:28.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InvoiceBulkUploadData.cs",
+              "DocumentMoniker": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Models\\Process\\InvoiceSubmission\\InvoiceBulkUploadData.cs",
+              "RelativeDocumentMoniker": "Helper_Master\\Models\\Process\\InvoiceSubmission\\InvoiceBulkUploadData.cs",
+              "ToolTip": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Models\\Process\\InvoiceSubmission\\InvoiceBulkUploadData.cs",
+              "RelativeToolTip": "Helper_Master\\Models\\Process\\InvoiceSubmission\\InvoiceBulkUploadData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T14:14:17.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IExportFileChecksum.cs",
+              "DocumentMoniker": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Interfaces\\IMasters\\IExportFileChecksum.cs",
+              "RelativeDocumentMoniker": "Helper_Master\\Interfaces\\IMasters\\IExportFileChecksum.cs",
+              "ToolTip": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Interfaces\\IMasters\\IExportFileChecksum.cs",
+              "RelativeToolTip": "Helper_Master\\Interfaces\\IMasters\\IExportFileChecksum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T13:42:10.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Entities.cs",
+              "DocumentMoniker": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Data\\Entities.cs",
+              "RelativeDocumentMoniker": "Helper_Master\\Data\\Entities.cs",
+              "ToolTip": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Data\\Entities.cs",
+              "RelativeToolTip": "Helper_Master\\Data\\Entities.cs",
+              "ViewState": "AgIAAG8CAAAAAAAAAIA0wG8CAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T13:12:19.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VendorController.cs",
+              "DocumentMoniker": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER\\Controllers\\Masters\\VendorController.cs",
+              "RelativeDocumentMoniker": "LMS_VENDOR_MASTER\\Controllers\\Masters\\VendorController.cs",
+              "ToolTip": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER\\Controllers\\Masters\\VendorController.cs",
+              "RelativeToolTip": "LMS_VENDOR_MASTER\\Controllers\\Masters\\VendorController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwD4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T13:15:03.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChecksumController.cs",
+              "DocumentMoniker": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER\\Controllers\\Masters\\ChecksumController.cs",
+              "RelativeDocumentMoniker": "LMS_VENDOR_MASTER\\Controllers\\Masters\\ChecksumController.cs",
+              "ToolTip": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\LMS_VENDOR_MASTER\\Controllers\\Masters\\ChecksumController.cs",
+              "RelativeToolTip": "LMS_VENDOR_MASTER\\Controllers\\Masters\\ChecksumController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T13:15:03.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IExportFileChecksum.cs",
+              "DocumentMoniker": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Masters\\IExportFileChecksum.cs",
+              "RelativeDocumentMoniker": "Helper_Master\\Masters\\IExportFileChecksum.cs",
+              "ToolTip": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Masters\\IExportFileChecksum.cs",
+              "RelativeToolTip": "Helper_Master\\Masters\\IExportFileChecksum.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwCoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T13:11:21.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InvoiceService.cs",
+              "DocumentMoniker": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Process\\InvoiceSubmission\\InvoiceService.cs",
+              "RelativeDocumentMoniker": "Helper_Master\\Process\\InvoiceSubmission\\InvoiceService.cs",
+              "ToolTip": "F:\\Flologic\\LMS_VENDOR_PORTAL\\LMSVendorNew\\LMS_VENDOR_MASTER\\Helper_Master\\Process\\InvoiceSubmission\\InvoiceService.cs",
+              "RelativeToolTip": "Helper_Master\\Process\\InvoiceSubmission\\InvoiceService.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T13:11:11.136Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

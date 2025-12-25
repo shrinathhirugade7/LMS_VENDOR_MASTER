@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\AGOS Project\\AGOSMaster\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|d:\\project\\agos project\\agosmaster\\helper_master\\portal\\workitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|solutionrelative:helper_master\\portal\\workitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|d:\\project\\agos project\\agosmaster\\helper_master\\models\\taskworkitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|solutionrelative:helper_master\\models\\taskworkitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345CACF2-4280-4643-AA6D-7B5134B9409D}|AGOSMaster\\AGOSMaster.csproj|d:\\project\\agos project\\agosmaster\\agosmaster\\controllers\\portal\\workitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{345CACF2-4280-4643-AA6D-7B5134B9409D}|AGOSMaster\\AGOSMaster.csproj|solutionrelative:agosmaster\\controllers\\portal\\workitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|d:\\project\\agos project\\agosmaster\\helper_master\\interfaces\\iportal\\iworkitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|solutionrelative:helper_master\\interfaces\\iportal\\iworkitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 138,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskWorkItem.cs",
+              "DocumentMoniker": "D:\\Project\\AGOS Project\\AGOSMaster\\Helper_Master\\Models\\TaskWorkItem.cs",
+              "RelativeDocumentMoniker": "Helper_Master\\Models\\TaskWorkItem.cs",
+              "ToolTip": "D:\\Project\\AGOS Project\\AGOSMaster\\Helper_Master\\Models\\TaskWorkItem.cs",
+              "RelativeToolTip": "Helper_Master\\Models\\TaskWorkItem.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAADwvz8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T07:28:53.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IWorkItem.cs",
+              "DocumentMoniker": "D:\\Project\\AGOS Project\\AGOSMaster\\Helper_Master\\Interfaces\\IPortal\\IWorkItem.cs",
+              "RelativeDocumentMoniker": "Helper_Master\\Interfaces\\IPortal\\IWorkItem.cs",
+              "ToolTip": "D:\\Project\\AGOS Project\\AGOSMaster\\Helper_Master\\Interfaces\\IPortal\\IWorkItem.cs",
+              "RelativeToolTip": "Helper_Master\\Interfaces\\IPortal\\IWorkItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:27:15.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WorkItem.cs",
+              "DocumentMoniker": "D:\\Project\\AGOS Project\\AGOSMaster\\Helper_Master\\Portal\\WorkItem.cs",
+              "RelativeDocumentMoniker": "Helper_Master\\Portal\\WorkItem.cs",
+              "ToolTip": "D:\\Project\\AGOS Project\\AGOSMaster\\Helper_Master\\Portal\\WorkItem.cs",
+              "RelativeToolTip": "Helper_Master\\Portal\\WorkItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T09:58:05.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WorkItemController.cs",
+              "DocumentMoniker": "D:\\Project\\AGOS Project\\AGOSMaster\\AGOSMaster\\Controllers\\Portal\\WorkItemController.cs",
+              "RelativeDocumentMoniker": "AGOSMaster\\Controllers\\Portal\\WorkItemController.cs",
+              "ToolTip": "D:\\Project\\AGOS Project\\AGOSMaster\\AGOSMaster\\Controllers\\Portal\\WorkItemController.cs",
+              "RelativeToolTip": "AGOSMaster\\Controllers\\Portal\\WorkItemController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowEAAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T09:58:25.31Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

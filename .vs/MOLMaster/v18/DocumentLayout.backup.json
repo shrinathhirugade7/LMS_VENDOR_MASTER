@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\MOL Project\\MOLMaster\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{345CACF2-4280-4643-AA6D-7B5134B9409D}|MOLMaster\\MOLMaster.csproj|d:\\project\\mol project\\molmaster\\molmaster\\controllers\\portal\\authenticatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{345CACF2-4280-4643-AA6D-7B5134B9409D}|MOLMaster\\MOLMaster.csproj|solutionrelative:molmaster\\controllers\\portal\\authenticatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|d:\\project\\mol project\\molmaster\\helper_master\\portal\\authenticate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9E82036-1270-43D6-A983-9008A8C2C00E}|Helper_Master\\Helper_Master.csproj|solutionrelative:helper_master\\portal\\authenticate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345CACF2-4280-4643-AA6D-7B5134B9409D}|MOLMaster\\MOLMaster.csproj|d:\\project\\mol project\\molmaster\\molmaster\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{345CACF2-4280-4643-AA6D-7B5134B9409D}|MOLMaster\\MOLMaster.csproj|solutionrelative:molmaster\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345CACF2-4280-4643-AA6D-7B5134B9409D}|MOLMaster\\MOLMaster.csproj|d:\\project\\mol project\\molmaster\\molmaster\\controllers\\portal\\workitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{345CACF2-4280-4643-AA6D-7B5134B9409D}|MOLMaster\\MOLMaster.csproj|solutionrelative:molmaster\\controllers\\portal\\workitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 138,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "D:\\Project\\MOL Project\\MOLMaster\\MOLMaster\\Startup.cs",
+              "RelativeDocumentMoniker": "MOLMaster\\Startup.cs",
+              "ToolTip": "D:\\Project\\MOL Project\\MOLMaster\\MOLMaster\\Startup.cs",
+              "RelativeToolTip": "MOLMaster\\Startup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T16:25:55.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WorkItemController.cs",
+              "DocumentMoniker": "D:\\Project\\MOL Project\\MOLMaster\\MOLMaster\\Controllers\\Portal\\WorkItemController.cs",
+              "RelativeDocumentMoniker": "MOLMaster\\Controllers\\Portal\\WorkItemController.cs",
+              "ToolTip": "D:\\Project\\MOL Project\\MOLMaster\\MOLMaster\\Controllers\\Portal\\WorkItemController.cs",
+              "RelativeToolTip": "MOLMaster\\Controllers\\Portal\\WorkItemController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwCMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T16:21:37.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Authenticate.cs",
+              "DocumentMoniker": "D:\\Project\\MOL Project\\MOLMaster\\Helper_Master\\Portal\\Authenticate.cs",
+              "RelativeDocumentMoniker": "Helper_Master\\Portal\\Authenticate.cs",
+              "ToolTip": "D:\\Project\\MOL Project\\MOLMaster\\Helper_Master\\Portal\\Authenticate.cs",
+              "RelativeToolTip": "Helper_Master\\Portal\\Authenticate.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAIwDQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:51:43.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthenticateController.cs",
+              "DocumentMoniker": "D:\\Project\\MOL Project\\MOLMaster\\MOLMaster\\Controllers\\Portal\\AuthenticateController.cs",
+              "RelativeDocumentMoniker": "MOLMaster\\Controllers\\Portal\\AuthenticateController.cs",
+              "ToolTip": "D:\\Project\\MOL Project\\MOLMaster\\MOLMaster\\Controllers\\Portal\\AuthenticateController.cs",
+              "RelativeToolTip": "MOLMaster\\Controllers\\Portal\\AuthenticateController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAmwFEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:50:49.511Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
